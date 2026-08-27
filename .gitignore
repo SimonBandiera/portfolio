@@ -1,3 +1,10 @@
 node_modules
 .idea
 .vscode
+# Deploy script — contains the private Plausible embed, keep out of git
+deploy.sh
+# Build output / generated
+.next
+dist
+next-env.d.ts
+.playwright-mcp

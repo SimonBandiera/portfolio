@@ -193,6 +193,10 @@
   font-style: normal;
 }
 
+.mono {
+  font-family: var(--font-geist-mono), ui-monospace, 'SFMono-Regular', Menlo, monospace;
+}
+
 html {
   font-size: var(--font-size);
   background: #141414;

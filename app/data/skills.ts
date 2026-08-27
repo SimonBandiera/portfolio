@@ -17,13 +17,18 @@ export const skills = {
     { name: "Express.js", color: "bg-green-600" },
     { name: "TailwindCSS", color: "bg-teal-500" },
     { name: "Svelte", color: "bg-red-500" },
+    { name: "LiteLLM", color: "bg-teal-400" },
+    { name: "Ollama", color: "bg-neutral-300" },
   ],
   backend: [
     { name: "Node.js", color: "bg-green-600" },
     { name: "FastAPI", color: "bg-neutral-600" },
     { name: "MongoDB", color: "bg-green-500" },
     { name: "MySql", color: "bg-blue-600" },
-    { name: "Neo4j", color: "bg-yellow-300" }
+    { name: "PostgreSQL", color: "bg-sky-600" },
+    { name: "Neo4j", color: "bg-yellow-300" },
+    { name: "Docker", color: "bg-blue-400" },
+    { name: "Kubernetes", color: "bg-blue-500" }
   ],
 };
 
